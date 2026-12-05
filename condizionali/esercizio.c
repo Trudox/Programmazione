@@ -9,7 +9,6 @@ int main(){
     }
     else if(a>=97 && a<=122){
         printf("Il carattere: %c, è minuscolo\n",a);
-    }
     else
         printf("Il carattere: %c, è altro\n",a);
 }
